@@ -23,6 +23,19 @@
         <aspectj.version>1.9.27</aspectj.version>
     </properties>
 
+    <!-- Все части JUnit одной версии: Allure тянет за собой свои -->
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.junit</groupId>
+                <artifactId>junit-bom</artifactId>
+                <version>${junit.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
     <dependencies>
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
