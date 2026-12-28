@@ -45,7 +45,7 @@ jobs:
           retention-days: 14
 
   java:
-    name: Java — JUnit 5
+    name: Java — JUnit 6
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:

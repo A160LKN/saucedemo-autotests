@@ -28,7 +28,7 @@ One UI test suite for the [saucedemo.com](https://www.saucedemo.com/) demo shop 
 | | Python | Java |
 |---|---|---|
 | Version | Python 3.10+ | Java 17, Maven |
-| Tests | pytest | JUnit 5 |
+| Tests | pytest | JUnit 6 |
 | Browser | Selenium WebDriver 4 | Selenium WebDriver 4 |
 | Opening and closing the browser | fixture in [`conftest.py`](python/conftest.py) | [`BaseTest`](java/src/test/java/tests/BaseTest.java) base class |
 | Parameters | `@pytest.mark.parametrize` | `@ParameterizedTest` + `@CsvSource` |

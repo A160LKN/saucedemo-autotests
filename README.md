@@ -28,7 +28,7 @@
 | | Python | Java |
 |---|---|---|
 | Версия | Python 3.10+ | Java 17, Maven |
-| Тесты | pytest | JUnit 5 |
+| Тесты | pytest | JUnit 6 |
 | Браузер | Selenium WebDriver 4 | Selenium WebDriver 4 |
 | Запуск и закрытие браузера | фикстура в [`conftest.py`](python/conftest.py) | базовый класс [`BaseTest`](java/src/test/java/tests/BaseTest.java) |
 | Параметризация | `@pytest.mark.parametrize` | `@ParameterizedTest` + `@CsvSource` |
